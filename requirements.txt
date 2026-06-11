@@ -1,0 +1,11 @@
+# Runtime dependency for cross-platform MP3 playback.
+# playsound3 is pure-Python (nothing to compile), so it installs cleanly on
+# Python 3.14. It auto-selects the OS audio backend: winmm/wmplayer on Windows,
+# afplay on macOS, gstreamer/ffplay/mpg123 on Linux.
+#
+# On Windows, MP3 still plays without this via the built-in winmm fallback;
+# otherwise the app falls back to the terminal beep.
+playsound3>=3.0
+
+# Development / testing only:
+pytest>=7
